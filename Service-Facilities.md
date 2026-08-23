@@ -76,11 +76,11 @@ unambiguously.
 Placing service facilities in your own route package is documented in depth in
 the reference guides:
 
-- [`../Examples/service-facility-setup-guide.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/service-facility-setup-guide.md)
+- [`../Examples/service-facility-setup-guide.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/service-facility-setup-guide.md)
   — the full setup flow: authoring paths, editor component setup, runtime and
   prefab components, the prefab contract, the FUSE pattern, finite storage,
   interchange purchase setup, and a release checklist.
-- [`../Examples/service-loader-component-blueprint.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/service-loader-component-blueprint.md)
+- [`../Examples/service-loader-component-blueprint.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/service-loader-component-blueprint.md)
   — every `ToolshedServiceStorage` and `ToolshedServiceLoadPoint` setting in
   component order, with recommended values for coal, water, diesel, bunker-C, and
   wood.
@@ -99,5 +99,5 @@ example, a diesel stand into a bunker-C stand).
 
 ---
 
-*Mirrored from [`docs/SERVICE_FACILITIES.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/docs/SERVICE_FACILITIES.md) - edit the repository copy.*
+*Mirrored from [`docs/SERVICE_FACILITIES.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/docs/SERVICE_FACILITIES.md) - edit the repository copy.*
 

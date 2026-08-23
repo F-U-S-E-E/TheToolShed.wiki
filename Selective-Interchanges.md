@@ -60,9 +60,9 @@ purchasable; production that returns loaded belongs in `outboundRoutes`.
 
 ### Reference
 
-- [`../Examples/selective-interchange-readme.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/selective-interchange-readme.md)
+- [`../Examples/selective-interchange-readme.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/selective-interchange-readme.md)
   — the full field reference and a minimal working example
-- [`../Examples/KingG.Appalachian-Railway.ToolshedSelectiveInterchanges.json`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/KingG.Appalachian-Railway.ToolshedSelectiveInterchanges.json)
+- [`../Examples/KingG.Appalachian-Railway.ToolshedSelectiveInterchanges.json`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/KingG.Appalachian-Railway.ToolshedSelectiveInterchanges.json)
   — a complete real configuration
 
 There is also a legacy RailLoader build of this feature in
@@ -75,5 +75,5 @@ There is also a legacy RailLoader build of this feature in
 
 ---
 
-*Mirrored from [`docs/SELECTIVE_INTERCHANGES.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/docs/SELECTIVE_INTERCHANGES.md) - edit the repository copy.*
+*Mirrored from [`docs/SELECTIVE_INTERCHANGES.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/docs/SELECTIVE_INTERCHANGES.md) - edit the repository copy.*
 

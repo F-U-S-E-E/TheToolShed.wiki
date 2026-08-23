@@ -56,7 +56,7 @@ intersect when coupled; lower it if the gap looks too wide.
 ## Authoring
 
 Full setup is in
-[`../Examples/link-pin-coupler-readme.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/link-pin-coupler-readme.md).
+[`../Examples/link-pin-coupler-readme.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/link-pin-coupler-readme.md).
 The short version:
 
 ### End Naming
@@ -71,7 +71,7 @@ Names ending in `Front` or `Rear` also work.
 ### Definition Component
 
 Paste an object from
-[`../Examples/link-pin-coupler-detail-model.json`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/link-pin-coupler-detail-model.json)
+[`../Examples/link-pin-coupler-detail-model.json`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/link-pin-coupler-detail-model.json)
 into the vehicle's `components` array, then tune `parent.path`,
 `transform.position`, `transform.rotation`, and `transform.scale`.
 
@@ -98,5 +98,5 @@ a link-and-pin setup renders both couplers at once.
 
 ---
 
-*Mirrored from [`docs/LINK_AND_PIN.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/docs/LINK_AND_PIN.md) - edit the repository copy.*
+*Mirrored from [`docs/LINK_AND_PIN.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/docs/LINK_AND_PIN.md) - edit the repository copy.*
 

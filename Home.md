@@ -15,13 +15,13 @@ authoring tool and is not required by players.
 
 ## Package Author Examples
 
-- [Service facility setup guide](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/service-facility-setup-guide.md)
-- [Service loader component blueprint](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/service-loader-component-blueprint.md)
-- [Selective interchange example](https://github.com/Hrogers-Rog/TheToolShed/blob/main/Examples/selective-interchange-readme.md)
+- [Service facility setup guide](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/service-facility-setup-guide.md)
+- [Service loader component blueprint](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/service-loader-component-blueprint.md)
+- [Selective interchange example](https://github.com/F-U-S-E-E/TheToolShed/blob/main/Examples/selective-interchange-readme.md)
 
 ## Project
 
-- [Repository](https://github.com/Hrogers-Rog/TheToolShed)
+- [Repository](https://github.com/F-U-S-E-E/TheToolShed)
 - [FUSE](https://github.com/F-U-S-E-E/FuseDevelopmentGroup)
 
 ---

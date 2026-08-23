@@ -83,5 +83,5 @@ locomotive's name.
 
 ---
 
-*Mirrored from [`docs/OIL_WOOD_FIRING.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/docs/OIL_WOOD_FIRING.md) - edit the repository copy.*
+*Mirrored from [`docs/OIL_WOOD_FIRING.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/docs/OIL_WOOD_FIRING.md) - edit the repository copy.*
 

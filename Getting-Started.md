@@ -1,17 +1,5 @@
 # Getting Started
 
-## Performance And Periodic Stutters
-
-Current Toolshed builds do not re-scan healthy service facilities or selective
-interchanges every two seconds. Only unresolved definitions retry; those retries
-share one lazy scene index and back off when no progress is possible. Scene
-changes reset discovery immediately. Coupler and facility animation helpers
-also avoid unchanged renderer, GameObject, and transform writes.
-
-If a regular hitch remains, enable FUSE frame-spike diagnostics and attach both
-`FUSE.log` and `Player.log`. The timestamp and named FUSE pump phase distinguish
-Toolshed discovery work from game or third-party work.
-
 ## Requirements
 
 - Railroader `2025.1.x`
@@ -92,9 +80,9 @@ Include `FUSE.log`, `Player.log`, the output of `/fuse.loaded`, your mod list, a
 the route package involved. Toolshed problems are usually route-content problems,
 so naming the route matters.
 
-Issues: <https://github.com/Hrogers-Rog/TheToolShed/issues>
+Issues: <https://github.com/F-U-S-E-E/TheToolShed/issues>
 
 ---
 
-*Mirrored from [`docs/GETTING_STARTED.md`](https://github.com/Hrogers-Rog/TheToolShed/blob/main/docs/GETTING_STARTED.md) - edit the repository copy.*
+*Mirrored from [`docs/GETTING_STARTED.md`](https://github.com/F-U-S-E-E/TheToolShed/blob/main/docs/GETTING_STARTED.md) - edit the repository copy.*
 
